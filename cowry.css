@@ -1,0 +1,158 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+nav {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 10px;
+    align-items: center;
+    max-width: 100%;
+    position: absolute; 
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 10vh;
+    background: transparent; 
+    z-index: 2;
+}
+
+.left {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    color: gray;
+    cursor: pointer;
+}
+
+.logo {
+    display: none;
+}
+
+.right {
+    display: flex;
+    gap: 15px;
+}
+
+.menu {
+    display: none;
+}
+
+.menu-container{
+    display: none;
+}
+
+.blue-container {
+    width: 100%;
+    height: 80vh;
+    background-color: #0066f5;
+    padding: 20px 10px 5px 15px;
+    position: absolute;
+    left: 0;
+    top: 0;
+    display: none;
+}
+
+
+.first-three span{
+    font-size: 35px;
+    color: white;
+    display: block;
+    margin-bottom: 20px;
+    animation: flow .5s forwards ease;
+    visibility: hidden;
+}
+
+.other-links span{
+    font-size: 24px;
+    display: block;
+    margin-bottom: 20px;
+    color: #80B3FA;
+    animation: flow .5s ease  forwards 1s;
+    visibility: hidden;
+}
+
+.other-links{
+    margin-top: 40px;
+}
+
+.menu-container:hover .blue-container{
+    display: block;
+}
+.x{
+    display: flex;
+    justify-content: end;
+    margin-right: 30px;
+}
+
+.x:hover .blue-container{
+    display: none;
+}
+
+.right button:first-child {
+    border: none;
+    color: #0066f5;
+    background-color: white;
+    padding: 10px 8px;
+    font-weight: bold;
+}
+
+.right button:last-child {
+    background-color: #0066f5;
+    color: white;
+    border: none;
+    padding: 10px 8px;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.container {
+    position: relative;
+    width: 100vw;
+    height: 100vh;
+    overflow: hidden;
+}
+
+
+body, html {
+    height: 100%;
+    width: 100%;
+}
+
+.bg-video {
+    position: absolute;
+    top: 0;
+    left: 0;
+    min-width: 100vw;
+    min-height: 100vh;
+    object-fit: cover;
+    z-index: 0;
+}
+
+
+.overlay-text {
+  position: absolute;
+  top: 60%;
+  left: 20%;
+  transform: translate(-50%, -50%);
+  color: #031735;
+  text-align: center;
+  z-index: 1;
+  width: 80vw;
+  text-shadow: 0 2px 16px rgba(0,0,0,0.7);
+}
+
+.overlay-text h1 {
+  font-size: 70px;
+  font-weight: bold;
+  margin-bottom: 1rem;
+}
+
+.overlay-text p {
+  font-size: 30px;
+  margin-left: -120px;
+}
+.put {
+    margin-left: -180px;
+}

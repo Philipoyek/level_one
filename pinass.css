@@ -1,0 +1,187 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+ nav{
+    display: flex;
+ }
+.nav-left{
+    display: flex;
+    align-items: center;
+}
+
+.nav-left img{
+   width: 140px;
+   height: 85px;
+}
+
+.nav-left span{
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.nav-left span:hover{
+   border-radius: 40px;
+   background-color: #e5e5e0;
+   padding: 16px; 
+   cursor: pointer;
+}
+
+.nav-right{
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    margin-left: 600px;
+}
+
+.nav-right span{
+    color: blue;
+}
+.nav-right span:hover{
+    cursor: pointer;
+    text-decoration: underline;
+    
+}
+
+.Log{
+     background-color: red;
+     border-radius: 20px;
+     padding: 15px;
+    color: white;
+}
+
+.Log:hover{
+    background-color: #CC001f;
+    cursor: pointer;
+}
+
+.Sign{
+    background-color: #DADAD1;
+    border-radius: 20px;
+    padding: 15px;
+}
+
+.Sign:hover{
+    background-color: #DADAD3;
+    cursor: pointer;
+}
+
+ header{
+    background-image: url(pinterest/4k-mountain.jpg);
+    background-blend-mode: overlay;  
+    background-color: #52514f;
+    height: 543.3px;
+    width: 100%;
+    display: flex;
+}
+
+header h2{
+    font-size: 70px;
+    font-weight: 600;
+    color: white;
+    padding: 150px 0 0 80px;
+}
+.welcome{
+    background-color: white;
+    height: 540px;
+    width: 40%;
+    margin-top: 1px;
+    margin-left: 260px;
+}
+
+.Facebook{
+    background-color: #eaedfe;
+     margin: 1%;
+     border-radius: 10px;
+     margin-top: 1px;   
+     padding: 10px 90px;
+     cursor: pointer;
+}
+.tap{
+    font-weight: 700;
+}
+
+.welcome img{
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    margin: 70px 0 0 0px;
+    margin-left: 50%;
+    margin-top: 10px;
+}
+
+.welcome h1{
+    font-size: 40px;
+    text-align: center;
+}
+
+.Email{
+  margin: 10% 25%; 
+  margin-top: 20px;   
+}
+
+.Email input{
+  border-radius: 15px;
+  padding: 15px 45px;
+}
+
+.password{
+  margin: 10% 25%;
+  margin-top: -40px;   
+}
+
+.password input{
+  background-image: url(pinterest/mdi-light--eye.png );
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: right 10px center;
+ background-size: 20px;
+  display: flex;
+  border-radius: 15px;
+  padding: 15px 45px;
+}
+
+.Forgot{
+    color: blue;
+    margin: -40px 25%;
+}
+
+.Forgot:hover{
+    cursor: pointer;
+    text-decoration: underline; 
+}
+
+ .login{ 
+    background-color: red;
+     border-radius: 20px;
+     padding: 15px 15px;
+     margin: 10px 25%;
+     text-align: center;
+     color: white;
+      background:linear-gradient(to left, #214cd7, #ff0000) ;
+ }
+
+ .login:hover{
+    background:linear-gradient(to right, #214cd7, #ff0000) ;
+    cursor: pointer;
+ }
+
+ header p{  
+     text-align: center;  
+ }
+
+.cont{
+     background-image: url(pinterest/flat-color-icons--google.png);
+     background-size: contain;
+     background-repeat: no-repeat;
+     background-position: left 10px center;
+     background-size: 20px;
+     display: flex;
+    margin: 10% 25%;
+    border-radius: 10px;
+     margin-top: 5px;   
+     padding: 15px 45px;
+     border: 1px solid #cfdff8;
+}

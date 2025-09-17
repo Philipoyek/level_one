@@ -1,0 +1,221 @@
+/* .content {
+    width: 300px;
+    height: 600px;
+    background-color: black;
+    border-radius: 15px;
+    margin-bottom: 20px;
+}
+
+.mother-container {
+    display: flex;
+    gap: 20px;
+} */
+
+body {
+    background-color: #141414;
+}
+
+.container {
+    display: flex;
+}
+
+.first-box{
+    width: 500px;
+    height: 50px;
+    border-radius: 30px;
+    border: 1px solid grey;
+    color: gray;
+    padding: 0px 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#first-icon{
+    width: 30px;
+    height: 20px;
+    background-color: gold;
+    border-radius: 50%;
+}
+#second-icon {
+    width: 30px;
+    height: 30px;
+    
+    border-radius: 50px;
+}
+
+.circles{
+    display: flex;
+    gap: 5px;
+    
+}
+.second-box{
+    width: 500px;
+    height: 300px;
+    border-radius: 10px;
+    border: 1px solid grey;
+    margin: 10px 0px;
+}
+.one-over-one{
+    display: flex;
+    align-items: center;
+    gap: 5px;
+
+}
+textarea{
+    background-color: #141414;
+    border: none;
+    color: white;
+    width: 100%;
+    height: 150px;
+}
+
+.textArea{
+    padding: 5px 8px;
+}
+
+.hr{
+    width: 100%;
+    height: 1px;
+    background-color: gray;
+    margin: 15px 0px 10px 0px;
+
+}
+.under-icons{
+    border: 1px solid gray;
+    border-radius: 20px;
+    width: 40px;
+    padding: 4px 6px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    color: white;
+    font-size: 10px;
+}
+#create{
+    background-color: gold;
+    border-radius: 20px;
+    border: none;
+    font-size: 12px;
+    padding: 6px 8px;
+}
+.under-text{
+    display: flex;
+    justify-content: space-between;
+    
+
+
+}
+.under-hr button {
+    background-color: black;
+    color: gray;
+    font-size: 12px;
+    border: 1px solid gray;
+    border-radius: 10px;
+    padding: 5px 10px;
+}
+.under-hr{
+    /* display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    padding: 5px 40px;
+    gap: 10px; */
+
+}
+.under-hr div {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+.third-box{
+    width: 480px;
+    height: 200px;
+    border-radius: 10px;
+    border: 1px solid gray;
+    padding: 15px 16px;
+    background-color: #141414;
+}
+.seed{
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #202020;
+    border-radius: 10px;
+    padding: 5px 8px;
+}  
+.under-seed{
+    color: gray;
+    font-size: 12px;
+}
+.flexed {
+    width: 200px;
+    height: 50px;
+    background-color: #202020;
+    border-radius: 10px;
+    padding: 5px 5px;
+}
+.the-fiexed {
+    display: flex;
+    gap: 10px;
+}
+.flexed{
+width: 200px;
+height: 50px;
+background-color: #202020;
+border-radius: 10px;
+padding: 5px 10px;
+display: flex;
+justify-content: space-around;
+align-items: center;
+}
+.the-flexed{
+    display: flex;
+    gap: 5px;
+}
+.flexed span{
+    color: grey;
+    font-size: 20px;
+}
+.flexed b {
+    color: white;
+}
+.hoverEffect{
+    width: 215px;
+    height: 40px;
+    border-radius: 10px;
+    background-color: #373737;
+    display: none;
+    position: absolute;
+    margin-left: -15px;
+    color: white;
+    padding: 10px 5px;
+}
+
+.hoverEffect span{
+    color: white;
+}
+.flexone{
+    position: relative;
+}
+.flexone:hover .hoverEffect{
+ display: block;
+}
+.flextwo{
+    position: relative;
+}
+.dropdown{
+    position: absolute;
+    width: 200px;
+    height: 200px;
+    background-color: #373737;
+    border-radius: 10px;
+    margin-top: -140px;
+    display: none;
+}
+
+.flextwo:hover .dropdown {
+    display: block
+    
+}

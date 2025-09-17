@@ -1,0 +1,140 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+ nav{
+    display: flex;
+ }
+.nav-left{
+    display: flex;
+    align-items: center;
+}
+
+.nav-left img{
+   width: 140px;
+   height: 85px;
+}
+
+.nav-left span{
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.nav-left span:hover{
+   border-radius: 40px;
+   background-color: #e5e5e0;
+   /* padding: 10px;  */
+   cursor: pointer;
+}
+
+.nav-right{
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    margin-left: 600px;
+}
+
+.nav-right span{
+    color: blue;
+}
+
+.nav-right span:hover{
+    cursor: pointer;
+    text-decoration: underline;
+}
+
+.Log{
+     background: linear-gradient(to left,  red, red);
+     border-radius: 20px;
+     padding: 15px;
+    color: white;
+}
+
+.Log:hover{
+    background: linear-gradient(to right,  #00804d, blue);
+    cursor: pointer;
+}
+
+.Sign{
+    background: linear-gradient(to right, white, grey);
+    border-radius: 20px;
+    padding: 15px;
+}
+
+.Sign:hover{
+    background: linear-gradient(to left, #e8e8568c, #87dfa3c7);
+    cursor: pointer;
+}
+
+body {
+  margin: 0;
+  font-family: sans-serif;
+  background-color: #dcfafa;
+}
+
+.container {
+  display: flex;
+  padding: 40px;
+  flex-wrap: wrap;
+  gap: 40px;
+  align-items: flex-start;
+}
+
+.text-box {
+  flex: 1;
+  max-width: 300px;
+}
+
+.text-box h1 {
+  font-size: 32px;
+  color: #005f6b;
+}
+
+.text-box p {
+  margin: 20px 0;
+  color: #333;
+}
+
+.text-box button {
+  padding: 10px 20px;
+  background-color: #f44336;
+  color: white;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(2, 200px);
+  grid-template-rows: auto;
+  gap: 20px;
+  flex: 2;
+}
+
+.card {
+  position: relative;
+  background-size: cover;
+  background-position: center;
+  height: 200px;
+  border-radius: 20px;
+  color: white;
+  display: flex;
+  align-items: flex-end;
+  padding: 15px;
+  font-weight: bold;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.card.large {
+  grid-column: span 2;
+  height: 250px;
+}
+
+.overlay-text {
+  background: rgba(0, 0, 0, 0.4);
+  padding: 8px 12px;
+  border-radius: 10px;
+}

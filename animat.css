@@ -1,0 +1,145 @@
+.container{
+    background-color: #0c0f21;
+    justify-self: center;
+    height: 490px;
+    width: 1000px;
+    margin-top: 100px;
+    display: flex;
+}
+
+.blue{
+     background-color: blue;
+      margin-left:40px ;
+     margin-top: 390px;
+     /* width: 30px; */
+
+}
+
+.blue1{
+  width: 50px;
+   height: 100px;
+   border-radius: 10px 10px 0px 0px;
+   animation: up 3s ease;
+   transform-origin: bottom;
+}
+
+.blue2{
+     width: 50px;
+   height: 100px;
+   border-radius: 10px 10px 0px 0px;
+   animation: up 3s ease;
+   transform-origin: bottom;
+}
+
+.blue3{
+     width: 50px;
+   height: 100px;
+   border-radius: 10px 10px 0px 0px;
+   animation: up 3s ease;
+   transform-origin: bottom;
+}
+
+.blue4{
+     width: 50px;
+   height: 100px;
+   border-radius: 10px 10px 0px 0px;
+   animation: up 3s ease;
+   transform-origin: bottom;
+}
+
+.blue5{
+     width: 50px;
+   height: 100px;
+   border-radius: 10px 10px 0px 0px;
+   animation: up 3s ease;
+   transform-origin: bottom;
+}
+
+.blue6{
+     width: 50px;
+   height: 100px;
+   border-radius: 10px 10px 0px 0px;
+   animation: up 3s ease;
+   transform-origin: bottom;
+}
+
+.blue7{
+    width: 50px;
+   height: 100px;
+   border-radius: 10px 10px 0px 0px;
+   animation: up 3s ease;
+   transform-origin: bottom;
+}
+
+.red{
+     background-color:  red;
+      margin-left:1px ;
+     margin-top: 390px;
+     /* width: 30px; */
+    
+    
+}
+
+.red1{
+  width: 50px;
+   height: 100px;
+   border-radius: 10px 10px 0px 0px;
+   animation: up 3s ease;
+   transform-origin: bottom;
+}
+
+.red2{
+    width: 50px;
+   height: 100px;
+   border-radius: 10px 10px 0px 0px;
+   animation: up 3s ease;
+   transform-origin: bottom;
+}
+
+.red3{
+  width: 50px;
+   height: 100px;
+   border-radius: 10px 10px 0px 0px;
+   animation: up 3s ease;
+   transform-origin: bottom;
+}
+
+.red4{
+     width: 50px;
+   height: 100px;
+   border-radius: 10px 10px 0px 0px;
+   animation: up 3s ease;
+   transform-origin: bottom;}
+
+.red5{
+    width: 50px;
+   height: 100px;
+   border-radius: 10px 10px 0px 0px;
+   animation: up 3s ease;
+   transform-origin: bottom;
+}
+
+.red6{
+    width: 50px;
+   height: 100px;
+   border-radius: 10px 10px 0px 0px;
+   animation: up 3s ease;
+   transform-origin: bottom;
+}
+
+.red7{
+     width: 50px;
+   height: 100px;
+   border-radius: 10px 10px 0px 0px;
+   animation: up 4s ease;
+   transform-origin: bottom;
+}
+
+@keyframes up{
+    to{
+        transform:scaleY(2);
+    }
+    from{
+        transform: scaleY(0);
+    }
+}
